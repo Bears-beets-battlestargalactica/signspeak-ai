@@ -1,0 +1,9 @@
+
+opencv-python
+mediapipe==0.10.21
+requests
+python-dotenv
+pyttsx3
+scikit-learn==1.5.1
+joblib==1.4.2
+pandas==2.2.2

@@ -1,0 +1,25 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Secrets/env
+.env
+.streamlit/secrets.toml
+
+# Runtime/local files
+chat_history.txt
+*.tmp
+
+# Local archives / duplicate snapshots
+old_versions/
+signspeak_ai_final/
+
+# IDE/editor
+.vscode/
+.idea/
